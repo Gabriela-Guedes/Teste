@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulário Academia de Super-heróis</title>
+  </head>
+  <body>
+    <h1>Formulário de inscrição para a Academia de Super-heróis</h1>
+    <h2>Preencha seus dados com cuidado</h2>
+
+    <form>
+      <fieldset>
+        <legend><strong>Informações do Herói</strong></legend>
+
+        <label for="nome_heroi">Nome do Herói:</label>
+        <input
+          type="text"
+          id="nome_heroi"
+          name="nome_heroi"
+          required
+          minlength="4"
+          placeholder="Ex: Incrível Hulk"
+        />
+        <br /><br />
+
+        <label for="identidade_secreta">Identidade Secreta:</label>
+        <input
+          type="password"
+          id="identidade_secreta"
+          name="identidade_secreta"
+          required
+          minlength="8"
+          placeholder="Ex: Identidade Secreta"
+        />
+        <br /><br />
+
+        <label for="telefone">Telefone (Sinal de Emergência):</label>
+        <input
+          type="tel"
+          id="telefone"
+          name="telefone"
+          placeholder="(99) 99999-9999"
+          pattern="\(\d{2}\) \d{5}-\d{4}"
+        />
+      </fieldset>
+
+      <fieldset>
+        <legend><strong>Poderes e Habilidades</strong></legend>
+
+        <p><strong>Alinhamento</strong></p>
+        <input type="radio" id="heroi" name="alinhamento" value="heroi" required />
+        <label for="heroi">Herói</label>
+
+        <input type="radio" id="vilao" name="alinhamento" value="vilao" />
+        <label for="vilao">Vilão</label>
+      </fieldset>
+
+      <br />
+      <input type="submit" value="Enviar" />
+    </form>
+  </body>
+</html>
